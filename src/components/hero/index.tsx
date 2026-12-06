@@ -9,6 +9,7 @@ import gymKhanaLogo from '~/assets/Gymkhana_logo.png';
 
 import { CardBody, CardContainer, CardItem } from './Card';
 import { InfiniteMovingCards } from './InfiniteCards';
+import { TypewriterHeading } from './Typewriter';
 
 import { data } from '~/assets/data.js';
 
@@ -34,9 +35,7 @@ const Hero = () => {
       <div className='mx-auto relative z-10 flex w-full max-w-screen-md flex-col lg:max-w-screen-xl'>
         <div className='flex h-fit w-full flex-col lg:flex-row'>
           <div className='flex h-full w-full basis-1/2 flex-col justify-center gap-4 px-3 py-4'>
-            <h1 className='text-[2.5rem] font-bold leading-[1] lg:text-7xl'>
-              Welcome to Gymkhana
-            </h1>
+            <TypewriterHeading />
             <h2 className='text-xl text-neutral-600'>
               Stay Informed about Upcoming Events and Club Activities on Campus.
             </h2>
