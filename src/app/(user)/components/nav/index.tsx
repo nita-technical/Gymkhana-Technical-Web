@@ -13,7 +13,7 @@ export const ActionBar = () => {
           target='_blank'
           rel='noopener noreferrer'
         >
-          Host Event
+          Join Us
         </Link>
       </Button>
     </div>
