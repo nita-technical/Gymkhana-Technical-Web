@@ -9,17 +9,17 @@ const executives = [
   {
     name: 'Siddarth Srivastava',
     post: 'Vice President (Boys)',
-    photo: '',
+    photo: '/executives/siddarth-srivastava.jpg',
   },
   {
     name: 'Subarna Roy',
     post: 'Vice President (Girls)',
-    photo: '',
+    photo: '/executives/subarna-roy.jpg',
   },
   {
     name: 'Shanit Tiwari',
     post: 'General Secretary Technical',
-    photo: '',
+    photo: '/executives/shanit-tiwari.jpg',
   },
   {
     name: 'Ashutosh Chaubey',
@@ -29,12 +29,12 @@ const executives = [
   {
     name: 'Arghyadeep Deb',
     post: 'General Secretary Cultural',
-    photo: '',
+    photo: '/executives/arghyadeep-deb.jpg',
   },
   {
     name: 'Raj Singh Rana',
     post: 'General Secretary Sports',
-    photo: '',
+    photo: '/executives/raj-singh-rana.jpg',
   },
   {
     name: 'Om Mishra',
@@ -49,32 +49,32 @@ const executives = [
   {
     name: 'Amrita Mukherjee',
     post: 'Asst. General Secretary Alumni',
-    photo: '',
+    photo: '/executives/amrita-mukherjee.jpg',
   },
   {
     name: 'Bhaagyesh Atul Mali',
     post: 'Asst. General Secretary Alumni',
-    photo: '',
+    photo: '/executives/bhaagyesh-atul-mali.jpg',
   },
   {
     name: 'Raima Chaudhury',
     post: 'Asst. General Secretary Cultural',
-    photo: '',
+    photo: '/executives/raima-chaudhury.jpg',
   },
   {
     name: 'Dweep Sutradhar',
     post: 'Asst. General Secretary Cultural',
-    photo: '',
+    photo: '/executives/dweep-sutradhar.jpg',
   },
   {
     name: 'Manish Kumar',
     post: 'Asst. General Secretary Sports',
-    photo: '',
+    photo: '/executives/manish-kumar.jpg',
   },
   {
     name: 'Ravi Raj',
     post: 'Asst. General Secretary Sports',
-    photo: '',
+    photo: '/executives/ravi-raj.jpg',
   },
 ];
 
