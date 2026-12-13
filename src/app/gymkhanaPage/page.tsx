@@ -1,83 +1,93 @@
 import Image from 'next/image';
 import Tabs from '~/components/tabs';
 
+// Gymkhana office bearers, session 2026-27
+// (Dean SW notification No. F.NITA/25/(9-DSA)/GYM-ELECT/2014-15/4316-23).
+// Photos are empty until they are added: put the file in
+// public/executives/ and set `photo` to '/executives/<file name>'.
 const executives = [
   {
-    name: 'Srijan Mallick',
+    name: 'Siddarth Srivastava',
     post: 'Vice President (Boys)',
-    photo: '/executives/4.png',
-  },
-  {
-    name: 'Srayashe Das',
-    post: 'Vice President (Girls)',
-    photo: '/executives/Srayashe Das.jpg',
-  },
-  {
-    name: 'SoumyaDeep Acharya',
-    post: 'Advisory Board',
-    photo: '/executives/Soumyadeep.jpg',
-  },
-  {
-    name: 'Swapnonil Ghosh',
-    post: 'Advisory Board',
-    photo: '/executives/swapnonil.png',
-  },
-  {
-    name: 'Chhitij Ranpal Damai',
-    post: 'General Secretary Technical',
-    photo: '/executives/20250130_130649 (1)~2.jpg',
-  },
-  {
-    name: 'Akmal Hossain',
-    post: 'General Secretary Alumni',
-    photo: '/executives/Akmal Hossain.png',
-  },
-  {
-    name: 'Sanuvab Guha',
-    post: 'General Secretary Cultural',
-    photo: '/executives/Sanuvab pic.webp',
-  },
-  {
-    name: 'Shrabani Singha',
-    post: 'Asst. General Secretary Technical',
-    photo: '/executives/Shrabani Singha .jpg',
-  },
-  {
-    name: 'Pritish Kumar Singh',
-    post: 'Asst. General Secretary Technical',
-    photo: '/executives/Pritish Kumar Singh.jpg',
-  },
-  {
-    name: 'Bishal Debnath',
-    post: 'Asst. General Secretary Alumni',
-    photo: '/executives/bishal.jpg',
-  },
-  {
-    name: 'Tamanna Sutradhar',
-    post: 'Asst. General Secretary Alumni',
-    photo: '/executives/Tamanna Sutradhar .jpg',
+    photo: '',
   },
   {
     name: 'Subarna Roy',
+    post: 'Vice President (Girls)',
+    photo: '',
+  },
+  {
+    name: 'Shanit Tiwari',
+    post: 'General Secretary Technical',
+    photo: '',
+  },
+  {
+    name: 'Ashutosh Chaubey',
+    post: 'General Secretary Alumni',
+    photo: '',
+  },
+  {
+    name: 'Arghyadeep Deb',
+    post: 'General Secretary Cultural',
+    photo: '',
+  },
+  {
+    name: 'Raj Singh Rana',
+    post: 'General Secretary Sports',
+    photo: '',
+  },
+  {
+    name: 'Om Mishra',
+    post: 'Asst. General Secretary Technical',
+    photo: '',
+  },
+  {
+    name: 'Satakshi Gupta',
+    post: 'Asst. General Secretary Technical',
+    photo: '',
+  },
+  {
+    name: 'Amrita Mukherjee',
+    post: 'Asst. General Secretary Alumni',
+    photo: '',
+  },
+  {
+    name: 'Bhaagyesh Atul Mali',
+    post: 'Asst. General Secretary Alumni',
+    photo: '',
+  },
+  {
+    name: 'Raima Chaudhury',
     post: 'Asst. General Secretary Cultural',
-    photo: '/executives/Subarna Roy .jpg',
+    photo: '',
   },
   {
-    name: 'Siddharth Srivastava',
+    name: 'Dweep Sutradhar',
     post: 'Asst. General Secretary Cultural',
-    photo: '/executives/siddharth.jpg',
+    photo: '',
   },
   {
-    name: 'Nishant Kumar Karn',
+    name: 'Manish Kumar',
     post: 'Asst. General Secretary Sports',
-    photo: '/executives/Nishant Karn .jpg',
+    photo: '',
   },
   {
-    name: 'Shaik Kothinti Vaseema Anjum',
+    name: 'Ravi Raj',
     post: 'Asst. General Secretary Sports',
-    photo: '/executives/vaseema.jpg',
+    photo: '',
   },
 ];
+
+// Shown instead of a photo while `photo` is empty, e.g. "Om Mishra" -> "OM".
+function initials(name: string) {
+  return name
+    .split(' ')
+    .filter(Boolean)
+    .map((part) => part[0])
+    .slice(0, 2)
+    .join('')
+    .toUpperCase();
+}
 
 export default function AboutGymkhana() {
   return (
@@ -136,13 +146,22 @@ export default function AboutGymkhana() {
                 key={index}
                 className='flex h-full flex-col items-center rounded-lg bg-white p-6 text-center shadow-lg transition-transform hover:scale-105'
               >
-                <Image
-                  src={exec.photo}
-                  alt={exec.name}
-                  width={80}
-                  height={80}
-                  className='rounded-full shadow-md'
-                />
+                {exec.photo ? (
+                  <Image
+                    src={exec.photo}
+                    alt={exec.name}
+                    width={80}
+                    height={80}
+                    className='rounded-full shadow-md'
+                  />
+                ) : (
+                  <div
+                    aria-hidden='true'
+                    className='flex h-20 w-20 items-center justify-center rounded-full bg-gray-200 text-xl font-semibold text-gray-500 shadow-md'
+                  >
+                    {initials(exec.name)}
+                  </div>
+                )}
                 <p className='mt-3 text-lg font-semibold'>{exec.name}</p>
                 <p className='text-sm text-gray-600'>{exec.post}</p>
               </div>
